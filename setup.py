@@ -18,12 +18,12 @@
 # Code Developed by: Nima Ghorbani <https://www.linkedin.com/in/nghorbani/>
 # 2018.11.07
 
-from setuptools import setup, find_packages
+from setuptools import find_packages, setup
 
 with open('requirements.txt') as f:requirements = f.read().splitlines(),
 
 setup(name='homogenus',
-      version='.5',
+      version='0.5',
       packages = find_packages(),
       author=['Nima Ghorbani'],
       author_email=['nima.gbani@gmail.com'],
